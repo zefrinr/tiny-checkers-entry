@@ -18,6 +18,10 @@ square tables (advance, centre, back-rank guard), trade term,
 tempo +4.
 
 Practice trials: Elo ~1190-1250 (starter: 0).
+Kit-packed build, trial-0: Elo 1195, 7W 11D 6L, 255s.
+
+`main.py` is built with the kit's `makefun compress` from the
+readable source in `src.py` (same engine, deterministic).
 
 ## Run it
 
